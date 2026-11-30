@@ -3,6 +3,12 @@
 Real systems I deployed and operated in production, covering the **problem, diagnosis, architecture, decisions, and results**.
 
 ---
+### [Moodle LMS for a PSEB Capacity-Building Programme →](lms-pseb-programme.md)
+Designed, deployed and operated a containerized Moodle platform for 3,000 trainees, with 300–400 live per session. Nginx, PHP-FPM and PostgreSQL tuning was built into the deployment before go-live, Redis handled sessions and caching, and data was backed up at three levels.
+ 
+`Docker` `Docker Compose` `Nginx` `PHP-FPM` `Moodle` `PostgreSQL` `Redis`
+ 
+---
 
 ### [University Admissions Portal →](admissions-portal.md)
 Diagnosed and fixed crashes under peak admission load (~8–12k applicants). Containerized the app, isolated the database on a private network, tuned the app server and database, and centralized TLS for every app on the server.

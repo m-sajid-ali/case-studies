@@ -10,8 +10,6 @@ Diagnosed and fixed crashes under peak admission load (~8–12k applicants). Con
 `Docker` `Docker Compose` `Nginx` `Gunicorn` `Django` `PostgreSQL` `Cloudflare`
 
 ---
-
----
  
 ### [Secure CI/CD Pipeline to Amazon EKS →](eks-cicd-pipeline.md)
 Built an automated pipeline for a Middle East client's web application: lint, test, a SonarQube quality gate that blocks failing builds, image builds to ECR, and kubectl deployment to EKS. Also wrote the Kubernetes manifests, Parameter Store secrets handling, and Route 53 DNS automation.

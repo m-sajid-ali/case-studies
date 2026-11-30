@@ -11,6 +11,16 @@ Diagnosed and fixed crashes under peak admission load (~8–12k applicants). Con
 
 ---
 
+---
+ 
+### [Secure CI/CD Pipeline to Amazon EKS →](eks-cicd-pipeline.md)
+Built an automated pipeline for a Middle East client's web application: lint, test, a SonarQube quality gate that blocks failing builds, image builds to ECR, and kubectl deployment to EKS. Also wrote the Kubernetes manifests, Parameter Store secrets handling, and Route 53 DNS automation.
+ 
+`AWS CodePipeline` `CodeBuild` `CodeCommit` `SonarQube` `Docker` `Amazon ECR` `Amazon EKS` `Kubernetes` `Route 53`
+ 
+---
+
+
 More case studies are being added.
 
 📫 [LinkedIn](https://www.linkedin.com/in/muhammad-sajid-ali-649aba107) · [GitHub](https://github.com/m-sajid-ali) · sajidali770@yahoo.com

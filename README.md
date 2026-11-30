@@ -10,7 +10,14 @@ Diagnosed and fixed crashes under peak admission load (~8–12k applicants). Con
 `Docker` `Docker Compose` `Nginx` `Gunicorn` `Django` `PostgreSQL` `Cloudflare`
 
 ---
+
+### [Automated DOMjudge Contest Infrastructure →](domjudge-contest-infrastructure.md)
+One-command deployment of the full DOMjudge platform for ICPC Asia Regionals (300–400 teams, around two events a year) and the Ignite contest (1,375 teams), which ran to completion without interruption after live tuning. Judging capacity scales by adding judgehosts in minutes.
  
+`Docker` `Bash` `DOMjudge` `Nginx` `PHP-FPM` `MariaDB`
+ 
+---
+
 ### [Secure CI/CD Pipeline to Amazon EKS →](eks-cicd-pipeline.md)
 Built an automated pipeline for a Middle East client's web application: lint, test, a SonarQube quality gate that blocks failing builds, image builds to ECR, and kubectl deployment to EKS. Also wrote the Kubernetes manifests, Parameter Store secrets handling, and Route 53 DNS automation.
  
